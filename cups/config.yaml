@@ -1,7 +1,7 @@
 ---
 version: 1.3.8
 slug: cups
-name: CUPS Print Server
+name: CUPS Print Server (fork)
 description: CUPS print server for network printing (fork edwood79: Avahi allow-interfaces fix)
 url: https://github.com/edwood79/cups-addon
 arch:
