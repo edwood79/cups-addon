@@ -109,7 +109,13 @@ Browsing Yes
 BrowseLocalProtocols dnssd
 DefaultShared Yes
 JobSheets none,none
-PreserveJobHistory No
+# Fork edwood79 fix (arest/cups-addon#52): with PreserveJobHistory No CUPS
+# removes the job from history right after completion; Apple clients poll
+# Get-Job-Attributes, get client-error-not-found, and RESUBMIT the job =
+# duplicate prints. Yes + PreserveJobFiles No keeps only completed job
+# entries (no files), verified to stop duplicates on iPhone/iPad.
+PreserveJobHistory Yes
+PreserveJobFiles No
 
 # @LOCAL plus explicit v6 prefixes: Port 631 listens on IPv6 and Apple
 # clients resolve *.local to AAAA first.
