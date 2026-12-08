@@ -108,7 +108,6 @@ SystemGroup lpadmin
 Browsing Yes
 BrowseLocalProtocols dnssd
 DefaultShared Yes
-JobSheets none,none
 # Fork edwood79 fix (arest/cups-addon#52): with PreserveJobHistory No CUPS
 # removes the job from history right after completion; Apple clients poll
 # Get-Job-Attributes, get client-error-not-found, and RESUBMIT the job =
